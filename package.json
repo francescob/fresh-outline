@@ -1,0 +1,15 @@
+{
+  "$schema": "https://fresh-editor.dev/schemas/package.schema.json",
+  "name": "outline",
+  "version": "0.1.0",
+  "description": "Code outline side panel: LSP document symbols of the current file, indented by hierarchy, click or Enter to jump",
+  "type": "plugin",
+  "author": "Francesco",
+  "license": "MIT",
+  "repository": "https://github.com/francescob/fresh-outline",
+  "keywords": ["outline", "symbols", "lsp", "navigation", "sidebar"],
+  "fresh": {
+    "min_version": "0.5.9",
+    "entry": "outline.ts"
+  }
+}

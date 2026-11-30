@@ -1,0 +1,18 @@
+{
+  "en": {
+    "cmd.outline_toggle": "Outline: Toggle",
+    "cmd.outline_toggle_desc": "Show or hide the symbol outline of the current file",
+    "msg.no_file": "No file open",
+    "msg.no_symbols": "No symbols",
+    "msg.no_lsp": "No LSP server for %{language}",
+    "msg.lsp_timeout": "The LSP server is not responding"
+  },
+  "it": {
+    "cmd.outline_toggle": "Outline: Mostra/Nascondi",
+    "cmd.outline_toggle_desc": "Mostra o nasconde l'outline dei simboli del file corrente",
+    "msg.no_file": "Nessun file aperto",
+    "msg.no_symbols": "Nessun simbolo",
+    "msg.no_lsp": "Nessun server LSP per %{language}",
+    "msg.lsp_timeout": "Il server LSP non risponde"
+  }
+}
