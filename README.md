@@ -51,6 +51,10 @@ the keyboard into it. To bind it to a key, add to
 ]
 ```
 
+**Tip:** with `"sidebar": { "accordion": "exclusive" }` in `config.json` only one
+sidebar section is open at a time, so the outline and the file explorer behave
+like two stacked tabs: opening one collapses the other.
+
 ## Settings
 
 Under *Settings → Plugin Settings → outline*:
