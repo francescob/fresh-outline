@@ -3,8 +3,9 @@
 A code outline side panel for the [Fresh](https://github.com/sinelaw/fresh) editor.
 
 It lists the symbols of the current file (classes, modules, methods, functions,
-constants, ...) as reported by the language server, indented by hierarchy, in
-a panel next to the editor, similar to the outline panel of Zed or VS Code.
+constants, ...) as reported by the language server, as a collapsible tree in a
+section of the sidebar under the file explorer, like the outline of Zed or
+VS Code.
 
 ```
  user.rb
@@ -18,9 +19,14 @@ a panel next to the editor, similar to the outline panel of Zed or VS Code.
 
 - Symbols from LSP `textDocument/documentSymbol`, hierarchical when the server
   supports it (works with any language that has an LSP server configured).
-- Follows the active file, refreshes on save and periodically, so symbols show
-  up on their own while the language server is still starting.
-- `Enter` or mouse click on a symbol jumps to it; `q` closes the panel.
+- Lives in the sidebar, under the file explorer; drag its divider to resize,
+  `×` on its header to close it.
+- Collapsible tree: classes and modules fold like folders.
+- Follows the active file and highlights the symbol that contains the cursor.
+- Refreshes after edits (debounced) and on save, and retries while the
+  language server is still starting.
+- Click a symbol to jump to it (the keyboard stays in the outline); `Enter`
+  jumps and gives the keyboard back to the editor.
 - Nerd Font icons when `editor.nerd_font_icons` is enabled, plain letters
   otherwise.
 - English and Italian translations.
@@ -35,7 +41,8 @@ git clone https://github.com/francescob/fresh-outline ~/.config/fresh/plugins/ou
 
 ## Usage
 
-Run **Outline: Toggle** from the command palette. To bind it to a key, add to
+Run **Outline: Toggle** from the command palette, and **Outline: Focus** to move
+the keyboard into it. To bind it to a key, add to
 `~/.config/fresh/config.json`:
 
 ```json
@@ -50,8 +57,8 @@ Under *Settings → Plugin Settings → outline*:
 
 | Setting | Default | Description |
 |---|---|---|
-| `width_percent` | `22` | Panel width, as a percentage of the window |
-| `refresh_interval_ms` | `3000` | Refresh interval while the panel is open |
+| `rows` | `15` | Rows the section asks for in the sidebar (a dragged divider wins) |
+| `follow_cursor` | `true` | Highlight the symbol that contains the cursor |
 
 ## Requirements
 
